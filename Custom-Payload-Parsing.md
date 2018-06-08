@@ -132,6 +132,9 @@ proximityManager.configuration().secureProfilePayloadResolvers(
 
 The resolvers above must be implemented by ourself. It contains logic of how to parse different payloads properly. Every payload resolver is connected with unique Payload ID, which is single byte value. So for now let's define our class by extending `PayloadResolver`:
 
+**Important:**
+> For Crypto V2 `PAYLOAD_ID` should be equals to `0x04`
+
 ``` Java
 class CustomPayloadResolver extends PayloadResolver {
   // Payload ID is used internally in SDK to know which parser should be used
